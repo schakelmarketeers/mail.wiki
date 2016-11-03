@@ -1,5 +1,3 @@
-# Tracking e-mails
-
 This package tracks the interactions with e-mails in two different ways:
 
 1. Images are re-routed through the tracker, which will mark the e-mail as
