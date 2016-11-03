@@ -116,7 +116,11 @@ which would mean that the tracker would be set up like this:
 
 ```php
 $trackHandlerInstance = new \MyProject\Tracking\TrackHandler;
-$router->map('GET', '/track/[i:type]/[:tracker]/[:target]', [trackHandlerInstance, 'handle']);
+$router->map(
+    'GET', 
+    '/track/[i:type]/[:tracker]/[:target]', 
+    [$trackHandlerInstance, 'handle']
+);
 ```
 
 And there you have it, you can now track links.
